@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ZeusTech Setup</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    background-color: #0a0a0a;
+    color: #e1e6f2;
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  header {
+    background-color: rgba(18, 18, 18, 0.9);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 10;
+    backdrop-filter: blur(8px);
+    overflow: hidden;
+  }
+
+  .logo {
+    font-weight: 900;
+    font-size: 1.5rem;
+    color: white;
+    letter-spacing: -0.05em;
+    user-select: none;
+  }
+
+  nav {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+  }
+
+  nav a {
+    color: #e1e6f2;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+  }
+
+  nav a:hover {
+    color: #3298dc;
+  }
+
+  .donate-btn {
+    background-color: #009cff;
+    border: none;
+    padding: 0.5rem 1.25rem;
+    border-radius: 6px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+
+  .donate-btn:hover {
+    background-color: #007acc;
+  }
+
+  /* Burger menu */
+  .burger {
+    display: none;
+    font-size: 1.8rem;
+    color: white;
+    cursor: pointer;
+  }
+
+  @media (max-width: 1000px) {
+    nav {
+      position: absolute;
+      top: 70px;
+      right: 0;
+      background: rgba(18,18,18,0.95);
+      flex-direction: column;
+      gap: 1.5rem;
+      padding: 1.5rem;
+      border-radius: 0 0 0 12px;
+      display: none;
+    }
+
+    nav.show {
+      display: flex;
+    }
+
+    .burger {
+      display: block;
+    }
+  }
+
+  main {
+    padding: 6rem 2rem 4rem;
+    max-width: 960px;
+    margin: 0 auto;
+  }
+
+  h1 {
+    font-weight: 900;
+    font-size: 3rem;
+    color: white;
+    text-align: center;
+    text-shadow: 0 0 10px rgba(255 255 255 / 0.2);
+    margin-bottom: 0.5rem;
+  }
+
+  p.description {
+    text-align: center;
+    color: #7a8499;
+    max-width: 600px;
+    margin: 0 auto 3rem;
+    font-weight: 500;
+    font-size: 1.1rem;
+  }
+
+  .card {
+    background: rgba(255 255 255 / 0.05);
+    border-radius: 12px;
+    padding: 1.5rem 2rem;
+    box-shadow: 0 0 20px rgba(0 0 0 / 0.25);
+    margin-bottom: 2rem;
+  }
+
+  .card h2 {
+    font-weight: 700;
+    font-size: 1.3rem;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .card dl {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    row-gap: 0.75rem;
+  }
+
+  .card dt {
+    font-weight: 600;
+    color: #cfd6e8;
+  }
+
+  .card dd {
+    margin: 0;
+    color: white;
+    font-weight: 400;
+  }
+
+  .split-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+    gap: 1.5rem;
+  }
+
+  ul {
+    margin: 0;
+    padding-left: 1.25rem;
+    list-style-type: disc;
+  }
+
+  ul li {
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+  }
+
+  .icon-computer::before {
+    content: "💻";
+    font-size: 1.3rem;
+  }
+
+  .icon-mouse::before {
+    content: "🖱️";
+    font-size: 1.3rem;
+  }
+
+  .icon-keyboard::before {
+    content: "⌨️";
+    font-size: 1.3rem;
+  }
+
+  @media (max-width: 600px) {
+    h1 {
+      font-size: 2.25rem;
+    }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">ZeusTech</div>
+  <nav id="navLinks">
+    <a href="about.html">About</a>
+    <a href="https://discord.gg/yourinvite" target="_blank">Contact</a>
+    <button class="donate-btn">Donate</button>
+  </nav>
+  <div class="burger" id="burger">&#9776;</div>
+</header>
+
+<main>
+  <h1>My Setup</h1>
+  <p class="description">The gear behind the scenes. A curated list of the hardware and peripherals that power my work, gaming, and creative projects.</p>
+
+  <section class="card">
+    <h2 class="icon-computer">Desktop</h2>
+    <dl>
+      <dt>CPU</dt>
+      <dd>Intel Core i7 12700KF</dd>
+
+      <dt>AIO</dt>
+      <dd>Arctic Freezer II 240mm</dd>
+
+      <dt>Mobo</dt>
+      <dd>ASRock B660M Pro RS</dd>
+
+      <dt>RAM</dt>
+      <dd>2 x 16GB DDR4 3600MHz</dd>
+
+      <dt>GPU</dt>
+      <dd>ASUS TUF RX 6800 OC</dd>
+
+      <dt>Storage</dt>
+      <dd>1TB SN570, 500GB Kioxia, 960GB Lexar NQ, 4TB HDD</dd>
+
+      <dt>Case</dt>
+      <dd>Lian Li A3 M-atx</dd>
+
+      <dt>PSU</dt>
+      <dd>Corsair RM750x 750W</dd>
+    </dl>
+  </section>
+
+  <div class="split-cards">
+    <section class="card">
+      <h2 class="icon-mouse">Mice & Mousepads</h2>
+      <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;">
+        <div>
+          <strong>Mice</strong>
+          <ul>
+            <li>Zowie ZA13-C</li>
+            <li>Razer Viper V2 Pro</li>
+            <li>Scyrox V8</li>
+            <li>Lamzu Inca</li>
+          </ul>
+        </div>
+        <div>
+          <strong>Mousepads</strong>
+          <ul>
+            <li>Skypad 3.0 XL (Glass)</li>
+            <li>InfinityMice Speed V2</li>
+            <li>Puretrak P-51 Mustang</li>
+            <li>Padsmith Crucible V2</li>
+            <li>Matrova Vein Custom</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 class="icon-keyboard">Keyboards</h2>
+      <ul>
+        <li><strong>ENVKB 65m</strong></li>
+        <li><strong>ENVKB MCRO</strong></li>
+        <li><strong>Tester68</strong></li>
+        <li><strong>"BumAss Sayo"</strong></li>
+        <li><strong>Pavlov</strong></li>
+      </ul>
+    </section>
+  </div>
+</main>
+
+<script>
+  const burger = document.getElementById("burger");
+  const nav = document.getElementById("navLinks");
+
+  burger.addEventListener("click", () => {
+    nav.classList.toggle("show");
+  });
+</script>
+</body>
+</html>
